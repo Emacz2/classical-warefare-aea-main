@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_embassy">
+  <BuildRestrictions>
+    <Territory>own</Territory>
+    <Distance>
+      <FromClass>MercenaryCamp</FromClass>
+      <MinDistance>50</MinDistance>
+    </Distance>
+  </BuildRestrictions>
+  <Cost>
+    <Resources>
+      <wood>150</wood>
+      <stone>50</stone>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="25.5" depth="25.5"/>
+    <Height>12.0</Height>
+  </Footprint>
+  <Health>
+    <Max>1200</Max>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+  <GarrisonHolder>
+    <Max>6</Max>
+    <List datatype="tokens">Infantry</List>
+  </GarrisonHolder>
+  <Identity>
+    <GenericName>Greek Mercanery Camp</GenericName>
+    <SpecificName>Stratopedeia Misthophorōn</SpecificName>
+    <Classes datatype="tokens">MercenaryCamp</Classes>
+    <VisibleClasses datatype="tokens">Village</VisibleClasses>
+    <Tooltip>Cheap Barracks-like structure that is buildable in neutral territory, but casts no territory influence. Train Mercenaries.</Tooltip>
+    <Icon>structures/mercenary_camp.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">-phase_town phase_village</Techs>
+    </Requirements>
+  </Identity>
+   <Upgrade>
+    <camp>
+      <Entity>structures/ptol/mercenary_camp_2</Entity>
+      <Tooltip>Upgrade to a bigger camp, train elite and advanced Mercenaries.</Tooltip>
+      <Cost>
+        <metal>25</metal>
+        <wood>100</wood>
+        <stone>25</stone>
+      </Cost>
+      <Time>30</Time>
+      <Variant>upgrading</Variant>
+      <Requirements>
+        <Techs datatype="tokens">phase_town</Techs>
+      </Requirements>
+    </camp>
+  </Upgrade>
+  <Loot>
+    <wood>20</wood>
+    <stone>0</stone>
+    <metal>20</metal>
+  </Loot>
+  <Obstruction>
+    <Static width="23.5" depth="23.5"/>
+  </Obstruction>
+  <Sound>
+    <SoundGroups>
+      <select>interface/select/building/sel_gymnasium.xml</select>
+      <constructed>interface/complete/building/complete_gymnasium.xml</constructed>
+    </SoundGroups>
+  </Sound>
+  <TerritoryDecay>
+    <DecayRate>1</DecayRate>
+  </TerritoryDecay>
+  <TerritoryInfluence disable=""/>
+ <Trainer>
+    <Entities replace="" datatype="tokens">
+      units/{civ}/merc_inf_spearman_b
+      units/{civ}/merc_inf_archer_b
+      units/{civ}/merc_cavalry_spearman_b
+    </Entities>
+  </Trainer>
+  <VisualActor>
+    <Actor>structures/ptolemies/settlement.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+</Entity>

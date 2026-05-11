@@ -1,0 +1,12 @@
+{
+	"type": "range",
+	"radius": 100,
+	"affects": ["Worker"],
+	"modifications": [
+		{ "value": "ResourceGatherer/BaseSpeed", "multiply": 1.2 }
+	],
+	"auraName": "King of the common folk",
+	"showDescription": 1,
+	"auraDescription": "Workers +20% gather rate.",
+	"overlayIcon": "art/textures/ui/session/auras/buildgather_bonus.png"
+}

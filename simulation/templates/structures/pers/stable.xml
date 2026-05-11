@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_stable">
+  <Footprint>
+    <Square width="22.0" depth="20.0"/>
+    <Height>5.0</Height>
+  </Footprint>
+  <Identity>
+    <Civ>pers</Civ>
+    <SpecificName>Paraspa</SpecificName>
+  </Identity>
+  <Obstruction>
+    <Static width="18.0" depth="16.0"/>
+  </Obstruction>
+   <Upgrade>
+    <persian_stoa>
+      <Entity>structures/{civ}/persian_stoa</Entity>
+      <Tooltip>Upgrade you baracks or stable to train champion infantry and cavalry.</Tooltip>
+      <Cost>
+        <metal>25</metal>
+        <stone>50</stone>
+        <wood>25</wood>
+      </Cost>
+      <Time>20</Time>
+      <Variant>upgrading</Variant>
+      <Requirements>
+        <Techs datatype="tokens">phase_town</Techs>
+      </Requirements>
+    </persian_stoa>
+  </Upgrade>
+  <VisualActor>
+    <Actor>structures/persians/stable.xml</Actor>
+    <FoundationActor>structures/fndn_6x5.xml</FoundationActor>
+  </VisualActor>
+</Entity>

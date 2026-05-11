@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_melee">
+  <Attack>
+    <Melee>
+      <AttackName>Pike</AttackName>
+      <Damage>
+        <Hack>5</Hack>
+        <Pierce>11</Pierce>
+      </Damage>
+      <MaxRange>10</MaxRange>
+      <PrepareTime>250</PrepareTime>
+      <RepeatTime>2000</RepeatTime>
+      <Bonuses>
+        <BonusCavMelee>
+          <Classes>Cavalry</Classes>
+          <Multiplier>2.5</Multiplier>
+        </BonusCavMelee>
+      </Bonuses>
+      <PreferredClasses datatype="tokens">Human</PreferredClasses>
+    </Melee>
+  </Attack>
+  <Cost>
+    <Resources>
+      <food>50</food>
+      <wood>35</wood>
+      <metal>15</metal>
+    </Resources>
+  </Cost>
+  <Identity>
+    <GenericName>Pikeman</GenericName>
+    <Tooltip>Counters: 2.5× vs Cavalry.</Tooltip>
+    <VisibleClasses datatype="tokens">Pikeman Polearm</VisibleClasses>
+  </Identity>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Crush op="add">1.5</Crush>
+        <Hack op="add">1.5</Hack>
+        <Pierce op="add">1</Pierce>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Sound>
+    <SoundGroups>
+      <attack_melee>attack/weapon/pike_attack.xml</attack_melee>
+    </SoundGroups>
+  </Sound>
+  <UnitAI>
+    <Formations datatype="tokens">
+      special/formations/syntagma
+    </Formations>
+  </UnitAI>
+  <UnitMotion>
+    <WalkSpeed op="mul">0.92</WalkSpeed>
+    <Acceleration op="mul">0.85</Acceleration>
+  </UnitMotion>
+</Entity>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="structures/ptol/mercenary_camp">
+  <Footprint>
+    <Square width="25.5" depth="25.5"/>
+    <Height>12.0</Height>
+  </Footprint>
+  <Health>
+    <Max>1600</Max>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+    <GarrisonHolder>
+    <Max>8</Max>
+    <List datatype="tokens">Infantry</List>
+  </GarrisonHolder>
+  <Identity>
+    <GenericName>Greek Mercanery Camp</GenericName>
+    <SpecificName>Stratopedeia Misthophorōn</SpecificName>
+    <Classes datatype="tokens">MercenaryCamp</Classes>
+    <Tooltip>Stronger version of mercancy camp, train Advanced mercanaries.</Tooltip>
+    <Icon>structures/mercenary_camp.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Loot>
+    <wood>20</wood>
+    <stone>0</stone>
+    <metal>20</metal>
+  </Loot>
+  <Obstruction>
+    <Static width="23.5" depth="23.5"/>
+  </Obstruction>
+  <Sound>
+    <SoundGroups>
+      <select>interface/select/building/sel_gymnasium.xml</select>
+      <constructed>interface/complete/building/complete_gymnasium.xml</constructed>
+    </SoundGroups>
+  </Sound>
+  <TerritoryDecay>
+    <DecayRate>1</DecayRate>
+  </TerritoryDecay>
+  <TerritoryInfluence disable=""/>
+ <Trainer>
+    <Entities replace="" datatype="tokens">
+      units/{civ}/merc_inf_spearman_a
+      units/{civ}/merc_inf_archer_a
+      units/{civ}/merc_tureos_spearman
+      units/{civ}/cavalry_spearman_a
+    </Entities>
+  </Trainer>
+  <VisualActor>
+    <Actor>structures/ptolemies/settlement.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+</Entity>

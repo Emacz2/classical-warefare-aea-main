@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="legionary|template_unit_infantry_melee_swordsman">
+  <Auras datatype="tokens">
+    units/testudo
+  </Auras>
+  <Builder>
+    <Entities datatype="tokens">
+      structures/rome/army_camp
+      structures/rome/temple_vesta
+      structures/rome/temple_mars
+      structures/rome/tower_artillery
+      structures/rome/numidian_camp
+    </Entities>
+  </Builder>
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack op="mul">1.05</Hack>
+        <Pierce op="mul">1.05</Pierce>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Hack op="add">0.5</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+   <ResourceGatherer>
+    <Rates>
+      <food.meat op="mul">1.15</food.meat>
+      <wood.tree op="mul">1.15</wood.tree>
+      <stone.rock op="mul">0.75</stone.rock>
+      <metal.ore op="mul">0.75</metal.ore>
+    </Rates>
+    <Capacities>
+      <food>10</food>
+      <wood>10</wood>
+      <stone>5</stone>
+      <metal>5</metal>
+    </Capacities>
+  </ResourceGatherer>
+  <Identity>
+    <GenericName>Legionary Swordsman</GenericName>
+    <Lang>latin</Lang>
+    <SpecificName>Legiōnārius</SpecificName>
+    <Icon>units/rome/infantry_legionary.png</Icon>
+    <VisibleClasses datatype="tokens">Legionary</VisibleClasses>
+    <Requirements>
+      <Techs datatype="tokens">roman_reforms</Techs>
+    </Requirements>
+  </Identity>
+   <Promotion>
+    <Entity>units/rome/champion_infantry_swordsman_first_cohert</Entity>
+    <RequiredXp>100</RequiredXp>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/romans/infantry_swordsman_c2.xml</Actor>
+  </VisualActor>
+</Entity>

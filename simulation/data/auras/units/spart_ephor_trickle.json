@@ -1,0 +1,11 @@
+{
+
+	"type": "global",
+	"modifications": [
+		{ "value": "ResourceTrickle/Rates/metal", "add": 0.5 }
+	],
+	"auraName": "Taxes",
+	"showDescription": 1,
+	"auraDescription": "Gain small trickle a +0.5 metal per second when Ephor garrisoned in Civic Center.",
+	"stackable": true
+}

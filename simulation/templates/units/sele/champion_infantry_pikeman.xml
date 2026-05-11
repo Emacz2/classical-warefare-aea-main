@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="greek_olympian|template_unit_champion_infantry_pikeman">
+    <Cost>
+    <BuildTime>20</BuildTime>
+  </Cost>
+    <Identity>
+    <Civ>sele</Civ>
+    <Lang>greek</Lang>
+    <GenericName>Silver Shield Pikeman</GenericName>
+    <SpecificName>Argyraspis</SpecificName>
+    <Icon>units/sele/champion_pikeman.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">traditional_army_sele</Techs>
+    </Requirements>
+  </Identity>
+  <Promotion>
+  <RequiredXp>300</RequiredXp>
+    <Entity>units/sele/champion_infantry_swordsman</Entity>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/seleucids/infantry_pikeman_c.xml</Actor>
+  </VisualActor>
+</Entity>

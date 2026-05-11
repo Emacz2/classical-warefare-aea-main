@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Entity>
+<Cost>
+    <BuildTime op="mul">1.2</BuildTime>
+</Cost>
+  <Attack>
+    <Ranged>
+      <MaxRange op="add">3.0</MaxRange>
+      <Projectile>
+        <Spread op="mul">0.9</Spread>
+    </Projectile>
+  </Ranged>
+</Attack>
+ <Resistance>
+    <Entity>
+      <Damage>
+        <Hack op="add">-0.5</Hack>
+        <Pierce op="add">-0.5</Pierce>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Identity>
+    <Lang>greek</Lang>
+    <GenericName>Rhodian Slinger</GenericName>
+    <SpecificName>Sphendonḗtēs Rhódios</SpecificName>
+    <Icon>units/mace/infantry_slinger.png</Icon>
+    <VisibleClasses datatype="tokens">Mercenary -Citizen</VisibleClasses>
+    <Tooltip>Rhodian slingers were renowned in the ancient world for their exceptional skill and effectiveness in using the sling as a projectile weapon; +2 max range and 10% more accurate.</Tooltip>
+  </Identity>
+  <ResourceGatherer disable=""/>
+</Entity>
+

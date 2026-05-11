@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_peltast">
+  <Cost>
+    <BuildTime op="mul">0.9</BuildTime>
+    <Resources>
+      <metal>80</metal>
+      <food>0</food>
+      <wood>0</wood>
+    </Resources>
+  </Cost>
+   <Attack>
+   <Capture>
+      <AttackName>Capture</AttackName>
+      <Capture>1.0</Capture>
+      <MaxRange>3</MaxRange>
+      <RepeatTime>1000</RepeatTime>
+    </Capture>
+  </Attack>
+ <Resistance>
+    <Entity>
+      <Damage>
+        <Hack>2</Hack>
+        <Pierce>2.5</Pierce>
+        <Crush>1</Crush>
+      </Damage>
+    </Entity>
+  </Resistance>
+   <Health>
+    <Max>135</Max>
+  </Health>
+      <Loot>
+    <xp>135</xp>
+  </Loot>
+  <UnitMotion>
+    <WalkSpeed op="mul">1.1</WalkSpeed>
+    <RunMultiplier op="mul">1.1</RunMultiplier>
+    <Acceleration op="mul">1.15</Acceleration>
+  </UnitMotion>
+  <Identity>
+    <Rank>Elite</Rank>
+    <Lang>greek</Lang>
+    <GenericName>Thracian Peltast</GenericName>
+    <SpecificName>Peltastḗs Thrâx</SpecificName>
+    <Icon>units/athen/infantry_javelinist.png</Icon>
+    <VisibleClasses datatype="tokens">Mercenary -Citizen Switch</VisibleClasses>
+  </Identity>
+  <Promotion disable=""/>
+  <VisualActor>
+    <Actor>units/athenians/merc_inf_javelinist_a.xml</Actor>
+  </VisualActor>
+</Entity>
+ 

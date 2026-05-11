@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_barracks">
+  <Identity>
+    <Civ>pers</Civ>
+    <SpecificName>Padgan</SpecificName>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      -units/{civ}/infantry_axeman_b
+      units/{civ}/infantry_axeman_conscript
+      -units/{civ}/infantry_spearman_b
+      units/{civ}/infantry_spearman_concsript
+      -units/{civ}/infantry_swordsman_b
+      -units/{civ}/infantry_archer_b
+      units/{civ}/infantry_archer_conscript
+      -units/{civ}/infantry_javelineer_b
+      units/{civ}/infantry_javelineer_conscript
+      -units/{civ}/infantry_slinger_b
+      units/{civ}/infantry_slinger_concsript
+    </Entities>
+  </Trainer>
+   <Upgrade>
+    <persian_stoa>
+      <Entity>structures/{civ}/persian_stoa</Entity>
+      <Tooltip>Upgrade you baracks or stable to train champion infantry and cavalry.</Tooltip>
+      <Cost>
+        <metal>25</metal>
+        <stone>50</stone>
+        <wood>25</wood>
+      </Cost>
+      <Time>20</Time>
+      <Variant>upgrading</Variant>
+      <Requirements>
+        <Techs datatype="tokens">phase_town</Techs>
+      </Requirements>
+    </persian_stoa>
+  </Upgrade>
+  <VisualActor>
+    <Actor>structures/persians/barracks.xml</Actor>
+  </VisualActor>
+</Entity>

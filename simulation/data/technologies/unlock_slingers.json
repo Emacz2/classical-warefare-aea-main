@@ -1,0 +1,28 @@
+{
+	"genericName": "Unlock slingers",
+	"description": "",
+	"cost": {
+		"food": 150,
+		"wood": 75,
+		"stone": 75
+
+		
+	},
+	"requirements": {
+		"all": [
+			{ "tech": "phase_village" },
+			{ "civ": "brit" },
+			{ "civ": "germ" },
+			{ "civ": "iber" },
+			{ "civ": "pers" },
+			{ "civ": "ptol" },
+			{ "civ": "sele" },
+			{ "civ": "theb" }
+		]
+	},
+	"requirementsTooltip": "Unlocked in village Phase.",
+	"icon": "helmet_corinthian_bronze_old.png",
+	"researchTime": 20,
+	"tooltip": "Unlock the ability to train slingers from baracks.",
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/maur/elephant_archer_b">
+  <Identity>
+    <Rank>Advanced</Rank>
+  </Identity>
+  <Attack>
+    <Ranged>
+      <Damage>
+        <Pierce op="mul">0.55</Pierce>
+      </Damage>
+    </Ranged>
+    </Attack>
+   <BuildingAI>
+    <DefaultArrowCount>2</DefaultArrowCount>
+    <GarrisonArrowMultiplier>1</GarrisonArrowMultiplier>
+    <MaxArrowCount>2</MaxArrowCount>
+    <GarrisonArrowClasses>Infantry Archer</GarrisonArrowClasses>
+  </BuildingAI>
+  <Promotion>
+    <Entity>units/maur/elephant_archer_e</Entity>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/mauryas/elephantry_archer_a_m.xml</Actor>
+  </VisualActor>
+</Entity>

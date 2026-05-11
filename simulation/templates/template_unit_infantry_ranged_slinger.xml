@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Sling</AttackName>
+      <Damage>
+        <Crush>3.5</Crush>
+        <Pierce>3.5</Pierce>
+      </Damage>
+      <MaxRange>47</MaxRange>
+      <PrepareTime>500</PrepareTime>
+      <RepeatTime>1000</RepeatTime>
+      <Projectile>
+        <Speed>125</Speed>
+        <Spread>2.5</Spread>
+        <Gravity>45</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="3"/>
+      </Projectile>
+    </Ranged>
+  </Attack>
+  <Resistance>
+    <Entity>
+      <Damage>
+       <Hack op="add">-0.5</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Cost>
+    <Resources>
+      <stone>25</stone>
+      <wood>25</wood>
+    </Resources>
+  </Cost>
+  <Identity>
+    <VisibleClasses datatype="tokens">Slinger</VisibleClasses>
+    <GenericName>Slinger</GenericName>
+  </Identity>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/sling_attack.xml</attack_ranged>
+    </SoundGroups>
+  </Sound>
+  <UnitMotion>
+    <WalkSpeed op="mul">1.09</WalkSpeed>
+    <Acceleration op="add">2.5</Acceleration>
+  </UnitMotion>
+  <Vision>
+    <Range>65</Range>
+  </Vision>
+</Entity>

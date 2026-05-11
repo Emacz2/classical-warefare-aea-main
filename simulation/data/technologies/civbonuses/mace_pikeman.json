@@ -1,0 +1,19 @@
+{
+	"genericName": "Phalangite core",
+	"autoResearch": true,
+	"description": "Infantry consisted primarely of shepherds",
+	"requirements": { "civ": "mace" },
+	"icon": "wooden_walls.png",
+	"tooltip": "Mace Foot Companions -0.5 Hack/Pierce, -1 Crush resistance but cost 5 less metal and -5% train time. .",
+	"modifications": [
+
+		{ "value": "Resistance/Entity/Damage/Hack", "add": -0.5 },
+		{ "value": "Resistance/Entity/Damage/Pierce", "add": -0.5 },
+		{ "value": "Resistance/Entity/Damage/Crush", "add": -1 },
+		{ "value": "Cost/BuildTime", "multiply": 0.95 },
+		{ "value": "Cost/Resources/metal", "add": -5 }
+		
+
+	],
+	"affects": ["Citizen Pikeman"]
+}

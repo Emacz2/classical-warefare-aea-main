@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_cavalry">
+<Identity>
+    <VisibleClasses datatype="tokens">Ranged</VisibleClasses>
+    <GenericName>Ranged Cavalry</GenericName>
+  </Identity>
+ <Cost>
+    <BuildTime>16</BuildTime>
+  </Cost>
+  <Health>
+    <Max>150</Max>
+  </Health>
+    <Loot>
+    <xp>150</xp>
+    <metal>15</metal>
+    <wood>15</wood>
+  </Loot>
+  <UnitAI>
+    <Formations datatype="tokens">
+      special/formations/skirmish
+    </Formations>
+  </UnitAI>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Crush>1</Crush>
+        <Hack>1.5</Hack>
+        <Pierce>1.5</Pierce>
+      </Damage>
+    </Entity>
+  </Resistance>
+</Entity>

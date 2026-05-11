@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_infantry_spearman">
+  <Health>
+    <Max>180</Max>
+  </Health>
+  <Identity>
+    <Civ>pers</Civ>
+    <Lang>persian</Lang>
+    <GenericName>Persian Immortal</GenericName>
+    <SpecificName>Anušiya</SpecificName>
+    <VisibleClasses datatype="tokens">Immortal</VisibleClasses>
+    <Icon>units/pers/champion_infantry.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Cost>
+    <BuildTime>18</BuildTime>
+    <Resources>
+      <food>100</food>
+      <metal>0</metal>
+      <wood>100</wood>
+    </Resources>
+  </Cost>
+    <Attack>
+    <Melee>
+      <Damage>
+        <Hack op="mul">0.90</Hack>
+        <Pierce op="mul">0.90</Pierce>
+      </Damage>
+    </Melee>
+  </Attack>
+ <Resistance>
+    <Entity>
+      <Damage>
+        <Crush>2</Crush> 
+        <Hack>3</Hack>
+        <Pierce>4</Pierce>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Upgrade>
+    <Immortal_archer>
+      <Entity>units/pers/champion_infantry_archer_upgrade</Entity>
+      <Tooltip>Switch to using the bow and arrow.</Tooltip>
+      <Variant>upgrading</Variant>
+      <Time>4</Time>
+    </Immortal_archer>
+  </Upgrade>
+  <VisualActor>
+    <Actor>units/persians/infantry_spearman_c2.xml</Actor>
+  </VisualActor>
+</Entity>

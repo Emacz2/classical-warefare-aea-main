@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_melee_spearman">
+  <Auras datatype="tokens">
+    units/han_scouttower
+  </Auras>
+  <Builder>
+    <Entities datatype="tokens">
+      -structures/wallset_palisade
+      structures/han/range
+    </Entities>
+  </Builder>
+  <Attack>
+    <Melee>
+      <AttackName>Ji</AttackName>
+      <Damage>
+        <Hack op="add">2</Hack>
+        <Pierce op="add">0.5</Pierce>
+      </Damage>
+      <MaxRange op="add">-0.5</MaxRange>
+      <RepeatTime op="add">250</RepeatTime>
+      <Bonuses>
+        <BonusCavMelee>
+          <Classes>Cavalry</Classes>
+          <Multiplier>2.5</Multiplier>
+        </BonusCavMelee>
+      </Bonuses>
+      <PreferredClasses datatype="tokens">Human</PreferredClasses>
+    </Melee>
+  </Attack>
+  <Identity>
+    <Civ>han</Civ>
+    <SelectionGroupName>units/han/infantry_pikeman_b</SelectionGroupName>
+    <GenericName>Halberdier</GenericName>
+    <SpecificName>Jǐ Bīng</SpecificName>
+    <Icon>units/han/infantry_halberdman.png</Icon>
+  </Identity>
+  <Promotion>
+    <Entity>units/han/infantry_pikeman_a</Entity>
+  </Promotion>
+  <UnitAI>
+    <Formations datatype="tokens">
+      special/formations/anti_cavalry
+    </Formations>
+  </UnitAI>
+  <VisualActor>
+    <Actor>units/han/infantry_halberdman_b.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/spart/champion_infantry_spear">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack op="mul">1.05</Hack>
+        <Pierce op="mul">1.05</Pierce>
+      </Damage>
+    </Melee>
+  </Attack>
+ <Resistance>
+    <Entity>
+      <Damage>
+        <Hack op="add">1</Hack>
+        <Pierce op="add">1</Pierce>
+	      <Crush op="add">5</Crush>
+      </Damage>
+    </Entity>
+  </Resistance>
+ <Health>
+    <Max op="add">25</Max>
+  </Health>
+ <UnitMotion>
+  <WalkSpeed op="mul">1.05</WalkSpeed>
+ </UnitMotion>
+  <Upgrade>
+    <xiphos>
+      <Entity>units/spart/champion_infantry_sword_olympian</Entity>
+      <Tooltip>Switch to using a sword.</Tooltip>
+      <Variant>upgrading</Variant>
+      <Time>4</Time>
+    </xiphos>
+  </Upgrade>
+  <Identity>
+    <Rank>Elite</Rank>
+    <GenericName>Royal Guard</GenericName>
+    <SpecificName>Hippeis</SpecificName>
+    <VisibleClasses datatype="tokens">Free</VisibleClasses>
+    <Icon>units/spart/olympic_spear.png</Icon>
+  </Identity>
+  <Promotion disable=""/>
+  <VisualActor>
+    <Actor>units/spartans/infantry_spearman_c_olympian.xml</Actor>
+  </VisualActor>
+</Entity>

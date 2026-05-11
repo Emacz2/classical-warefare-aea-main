@@ -1,0 +1,12 @@
+{
+	"type": "global",
+	"affects": ["Champion"],
+	"affectedPlayers": ["MutualAlly"],
+	"modifications": [
+    { "value": "Cost/BuildTime", "multiply": 0.9 }
+	],
+	"auraName": "Champion Fighters",
+	"showDescription": 1,
+	"auraDescription": "Champions -10% train time."
+}
+
